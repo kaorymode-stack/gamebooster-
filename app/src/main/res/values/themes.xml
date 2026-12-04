@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.GameBoost" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#3DDC84</item>
+        <item name="colorPrimaryVariant">#2AB06F</item>
+        <item name="colorOnPrimary">#0B0E14</item>
+        <item name="android:windowBackground">#0B0E14</item>
+        <item name="android:statusBarColor">#0B0E14</item>
+        <item name="android:navigationBarColor">#0B0E14</item>
+    </style>
+</resources>
